@@ -2,7 +2,7 @@ from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sess
 from sqlalchemy.orm import declarative_base
 from env import DATABASE_USER, DATABASE_USER_PASSWORD, DATABASE_NAME
 
-DATABASE_URL = f'postgresql+asyncpg://{DATABASE_USER}:{DATABASE_USER_PASSWORD}@localhost/{DATABASE_NAME}'
+DATABASE_URL = f'postgresql+asyncpg://faq:856565@db/faq_db'
 
 engine = create_async_engine(DATABASE_URL, echo=True)
 
